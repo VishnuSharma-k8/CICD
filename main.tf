@@ -10,7 +10,7 @@ terraform {
 
   # where the state file is kept
   backend "s3" {
-    bucket       = "YOUR-BUCKET-NAME"
+    bucket       = "tf-state-vishnu-2026"
     key          = "jenkins-demo/terraform.tfstate"
     region       = "ap-south-1"
     use_lockfile = true
