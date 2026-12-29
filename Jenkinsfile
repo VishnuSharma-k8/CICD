@@ -1,4 +1,4 @@
-pipealine {
+pipeline {
     agent any
     environment {
         DOCKERHUB = credentials('dockerhub')
